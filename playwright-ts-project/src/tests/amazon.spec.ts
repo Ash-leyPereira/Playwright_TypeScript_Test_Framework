@@ -39,7 +39,7 @@ test.describe('Amazon.in product search and cart', () => {
 
     const cart = new CartPage(productPage);
     const cartItemTitle = await cart.firstCartItemTitle();
-    expect(cartItemTitle || productTitle).toContain('Logitech1');
+    expect(cartItemTitle || productTitle).toContain('Logitech123');
 
     const cartSubtotalText = await cart.cartSubtotal();
     const cartSubtotal = parsePrice(cartSubtotalText);
